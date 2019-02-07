@@ -1,0 +1,1 @@
+Today I felt a little confused while learning about Javascript classes. I tend to get easily flustered when too much information is thrown at me. 
