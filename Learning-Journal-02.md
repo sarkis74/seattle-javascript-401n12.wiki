@@ -1,0 +1,1 @@
+I have difficulty understanding the lab instructions. I think it would be good to indicate if files are necessary or convenient for lab sections and also it would be good to know what's off limits in solutions. 
