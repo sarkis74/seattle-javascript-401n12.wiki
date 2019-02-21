@@ -1,0 +1,1 @@
+Today I improved my knowledge of buffers. I learned how to pass hex numbers in new buffers to create text. I also learned more about bmp files and how to read their data. I still struggle understanding how offsets are read and how to manipulate buffers to make edits.
