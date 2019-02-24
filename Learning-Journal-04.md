@@ -1,0 +1,1 @@
+Today’s CC class was informative. I thought the resume portion was too long. Writing a resume is pretty self explanatory in my opinion. It could’ve been write the resume on your own and get feedback online. The professional pitch portion was very helpful for me because it’s something I really need to work on. I believe (know) mental illness will be a disqualifier in the future.
