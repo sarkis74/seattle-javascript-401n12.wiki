@@ -22,6 +22,8 @@ You can control the order in which they are called
 Pass additional data  
 Make reusable reducers for common tasks 
 
+***
+
 ## Actions  
 
 * Payloads of info that send data from app to store  
